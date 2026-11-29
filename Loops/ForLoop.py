@@ -422,7 +422,7 @@
 
 
 
-# 102.wap to print the square of all the integers present in a list. 
+# 101.wap to print the square of all the integers present in a list. 
 # l = [1,2,3,4,5,6]
 # a =[]
 # for i in l :
@@ -432,10 +432,23 @@
 
 
 
-# 101.Wap to replace the special character present in a string by space. 
+# 102.Wap to replace the special character present in a string by space. 
+# s = 'hello@12#13'
+# d=''
+# for i in s :
+#     if i in '!@#$%^&*':
+        
+
 
 
 # 103.Wap to extract all the odd number present at even index from a list. 
+li = [7, 4, 6, 21, 5, 7, 2, 3, 5]
+out=[]
+for i in range(len(li)):
+    if i%2!=0:
+        if li[i]%2==0:
+            out.append(li[i])
+print(out)
 
 
 # 104.Wap to extract all the mutable values present in a tuple. 
