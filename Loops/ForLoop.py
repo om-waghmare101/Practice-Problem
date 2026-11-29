@@ -441,17 +441,25 @@
 
 
 
-# 103.Wap to extract all the odd number present at even index from a list. 
-li = [7, 4, 6, 21, 5, 7, 2, 3, 5]
-out=[]
-for i in range(len(li)):
-    if i%2!=0:
-        if li[i]%2==0:
-            out.append(li[i])
-print(out)
+# # 103.Wap to extract all the odd number present at even index from a list. 
+# li = [7, 4, 6, 21, 5, 7, 2, 3, 5]
+# out=[]
+# for i in range(len(li)):
+#     if i%2!=0:
+#         if li[i]%2==0:
+#             out.append(li[i])
+# print(out)
 
 
 # 104.Wap to extract all the mutable values present in a tuple. 
+# t = (3, 34, 5, [123, 34, 3], "wr", {1, 2}, {"a": 10})
+# out = []
+
+# for i in range(len(t)):
+#     if type(t[i]) in (list, dict, set):
+#         out.append(t[i])
+
+# print(out)
 
 
 # 105.Wap to get the following output. 
