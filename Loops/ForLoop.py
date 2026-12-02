@@ -467,19 +467,16 @@
 #                In=’10100011231’ 
 #                Out=’010111000’    ( 0→1 and 1→0 if it is other than 0 &1 ignore)
 
-# intt = 100100010204
-# out =[0]
-# while intt > 0:
-#     a = intt%10
-#     if a == 1:
-#         out.append(0)
-#     elif a == 0 : 
-#         out.append(1)
-#     else: 
+# intt = '100100010204'
+# out = ''
+# for i in intt:
+#     if i == '1':
+#         out += '0'
+#     elif i == '0':
+#         out += '1'
+#     else:
 #         pass
-
 # print(out)
-        
 
 
 
