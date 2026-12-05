@@ -486,9 +486,48 @@
 #               In=’abacbaacc’ 
 #               Out={‘a’:4,’b’:2,’c’:3} 
 
+s = 'abacbaacc'
+key = []
+value = []
+for i in range(len(s)):
+    if s[i] not in key:
+        key.append(s[i])
+for i in key:
+    count = 0
+    for j in range(len(s)):
+        if i == s[j]:
+            count += 1
+    value.append(count)
+
+out = dict(zip(key, value))
+print(out)
+    
+
+
 
 
 # 107.wap to extract keyvalue pair from the dictionary only if the key is Boolean datatype. 
+
+# d = {
+#     True: "Python",
+#     False: "Java",
+#     1: "C++",
+#     "name": "Robin",
+#     2.5: "JavaScript"
+# }
+# out =[]
+# result = {}
+# for key, value in d.items():
+#     if type(key) == bool:
+#         result[key] = value
+
+# print(result)
+
+
+
+
+
+
 
 
 
